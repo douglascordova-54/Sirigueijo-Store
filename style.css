@@ -1,0 +1,163 @@
+/*para  a página toda */
+body {
+    font-family: Arial, sans-serif;
+    /* fonte do meu site */
+    background-color: #ffffff;
+    margin: 0;
+}
+
+/* cabeçalho */
+header {
+  background-color: #ff0000;
+  color: white; /* cor do texto */
+  padding: 15px 20px; /* espaço interno */
+  margin: 0;
+}
+
+/* logo + nome da loja lado a lado */
+#topo-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+#logotipo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+/* menu */
+nav {
+    background-color: #8b1a1a;
+}
+
+nav ul {
+    display: flex;
+    /*deixa as coisas lado a lado */
+    justify-content: center;
+    /*centraliza*/
+    list-style: none;
+    /* tira as bolinhas da lista */
+    gap: 30px;
+    /*espaço entre os itens */
+    padding: 15px 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    /* tira o sublinhado dos links */
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffee00;
+    /*muda cor quando passo o mouse */
+}
+
+/*seções em geral */
+section {
+    padding: 30px 20px;
+}
+
+#catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* faz em 3 colunas */
+    gap: 20px;
+}
+
+section h2 {
+    color: #8b1a1a;
+    font-size: 22px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+    /* linha embaixo do título */
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* banner do inicio */
+.banner {
+    background-color: #e0e0e0;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 8px;
+    /*deixa os cantos arredondados */
+    margin: 20px;
+}
+
+/* os 3 produtos em destaque */
+div.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* faz em 3 colunas */
+    gap: 20px;
+}
+
+/*meus 6 produtos, 3 colunas e 2 linhas */
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/*O card de cada produto */
+.card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+}
+
+/* imagem do produto */
+.card img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: cover;
+    /* corta a imagem sem esticar */
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/*faz o link vira botão */
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    background-color: #8b1a1a;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.card a:hover {
+    background-color: #ff4d4d;
+}
+
+/* rodapé */
+footer {
+    background-color: #e0e0e0;
+    color: #333;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+/*imagem do meu footer*/
+#logo-footer {
+    width: 30px;
+    height: 30px;
+}
+
+/*deixa minha imagem ao lado da escrita*/
+#copyright {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
